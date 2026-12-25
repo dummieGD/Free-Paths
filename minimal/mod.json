@@ -7,10 +7,10 @@
 		"ios": "2.2091"
 	},
 	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"name": "{{ Free Paths }}",
+	"version": "{{ 1.0.0 }}",
+	"developer": "{{ dummieGD }}",
+	"description": "{{ Removes the Mana Orb requirement from buying paths. }}",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
